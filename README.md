@@ -2,6 +2,10 @@
 
 A full-stack web application for interactive stock analysis, featuring candlestick charts, multiple technical indicators, company information display, and customizable layouts.
 
+## Disclaimer / Warning
+
+> **⚠️ Important:** This project is **NOT financial or investment advice**. The code is provided solely for **educational and study purposes**. It comes with no warranty of any kind. Anyone using or acting on this software does so **entirely at their own risk and responsibility**. Always consult a licensed financial advisor before making any investment decisions.
+
 ## Features
 
 - **Interactive Candlestick Chart**: Real-time rendering of stock data via Yahoo Finance (`yfinance`).
