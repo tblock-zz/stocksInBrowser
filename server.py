@@ -653,7 +653,7 @@ document.addEventListener('DOMContentLoaded', function() {
 # ---------------------------------------------------------------------------
 
 app = Flask(__name__)
-CORS(app)
+CORS(app, origins=['http://127.0.0.1:5000', 'http://localhost:5000'])
 
 
 @app.route('/')
@@ -753,4 +753,4 @@ if __name__ == '__main__':
     print('  \U0001F680  Stock Candlestick Chart')
     print('  Open http://127.0.0.1:5000 in your browser')
     print()
-    app.run(debug=True, host='0.0.0.0', port=5000)
+    app.run(debug=False, host='127.0.0.1', port=5000)
